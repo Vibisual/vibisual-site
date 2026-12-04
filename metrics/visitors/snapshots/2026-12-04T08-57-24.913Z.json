@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "methodology": "abacus-browser-marker-v2",
+  "source": "https://abacus.jasoncameron.dev/get/vibisual-pro/site-total",
+  "collectionStartedAt": "2026-12-04T08:57:24.697Z",
+  "asOf": "2026-12-04T08:57:24.913Z",
+  "counterValue": 388,
+  "sourceResponse": {
+    "value": 388
+  },
+  "sourceResponseSha256": "4d3034a7fdfc66130ca0988af5a74a9266d4057aae1abd1b2912773c183168b5",
+  "sourceHeaders": {
+    "httpDate": "2026-12-04T08:57:24.000Z"
+  },
+  "previous": {
+    "snapshot": "/metrics/visitors/snapshots/2026-12-03T16-20-55.591Z.json",
+    "evidenceSha256": "7aea005ac000ca6c41326de8267ea7329272f050738e667d1a65befa644bbc26",
+    "asOf": "2026-12-03T16:20:55.591Z",
+    "counterValue": 388
+  },
+  "changeFromPrevious": 0,
+  "caveats": {
+    "publicWritableCounter": true,
+    "verifiedPeople": null,
+    "automatedRequests": null,
+    "description": "An external publicly writable aggregate counter. Browser markers reduce repeated increments; unique people and automated requests are not verified."
+  }
+}
