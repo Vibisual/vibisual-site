@@ -4,19 +4,19 @@
   "methodology": "github-installer-downloads-v2",
   "stars": 1,
   "installerDownloads": 389,
-  "allAssetDownloads": 2122,
+  "allAssetDownloads": 2123,
   "verifiedInstallations": null,
   "activeUsers": null,
-  "asOf": "2026-12-20T17:57:59.615Z",
+  "asOf": "2026-12-21T00:23:22.523Z",
   "source": "https://api.github.com/repos/Vibisual/vibisual/releases?per_page=100",
   "methodologyUrl": "/metrics/",
-  "snapshot": "/metrics/snapshots/2026-12-20T17-57-59.615Z.json",
-  "evidenceSha256": "25a0b250355737e12615bae0dc0a2bc840625b6dfade6e20b8753c5c79cfdf75",
-  "dataSha256": "0f819ba0d1db1fb1a36e15fc65ff1af6d7c478100c9e306be32dca17de01bdef",
+  "snapshot": "/metrics/snapshots/2026-12-21T00-23-22.523Z.json",
+  "evidenceSha256": "a8506137680f2abe9c55e04bc8c12863444b0453f34081b2de00f5dadfabd4c7",
+  "dataSha256": "8417ddb444b70e7930e441d8efc3a4c02076854ed38a8b8d86b5582f78a6cc55",
   "previousObservation": {
-    "snapshot": "/metrics/snapshots/2026-12-20T13-48-01.907Z.json",
-    "evidenceSha256": "078f93d9abebb4d6a4f3f5d98eb79612948c0b53bb90957c1ec6766977795854",
-    "asOf": "2026-12-20T13:48:01.907Z"
+    "snapshot": "/metrics/snapshots/2026-12-20T17-57-59.615Z.json",
+    "evidenceSha256": "25a0b250355737e12615bae0dc0a2bc840625b6dfade6e20b8753c5c79cfdf75",
+    "asOf": "2026-12-20T17:57:59.615Z"
   },
   "downloadChange": {
     "basis": "same-methodology-asset-ids",
