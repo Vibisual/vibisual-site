@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "methodology": "abacus-browser-marker-v2",
   "source": "https://abacus.jasoncameron.dev/get/vibisual-pro/site-total",
-  "counterValue": 438,
-  "collectionStartedAt": "2026-12-23T09:11:57.466Z",
-  "asOf": "2026-12-23T09:11:57.593Z",
-  "snapshot": "/metrics/visitors/snapshots/2026-12-23T09-11-57.593Z.json",
-  "evidenceSha256": "525ae036de7b1338226a811f402098592c8882a706fa6598bcc45ca50bc46da1",
-  "sourceResponseSha256": "33f0885548cc410f382b6a456654441275ea7f7098cf980cd1bd908222ff797a",
+  "counterValue": 440,
+  "collectionStartedAt": "2026-12-23T16:36:43.607Z",
+  "asOf": "2026-12-23T16:36:43.919Z",
+  "snapshot": "/metrics/visitors/snapshots/2026-12-23T16-36-43.919Z.json",
+  "evidenceSha256": "9d3cf9d5d203a9d94993111d242ddab2c156f8a0828e965cb8c5db637cc897e9",
+  "sourceResponseSha256": "10a77bcd2d5b4f3b9fcaaf5c67149001884af99ccdc8786c97597054cb87b109",
   "previous": {
-    "snapshot": "/metrics/visitors/snapshots/2026-12-23T08-16-37.087Z.json",
-    "evidenceSha256": "a6400b634293f28df97b8d13bbbfccdad961cbd5ca5b09c04e87302bd4900214",
-    "asOf": "2026-12-23T08:16:37.087Z",
-    "counterValue": 436
+    "snapshot": "/metrics/visitors/snapshots/2026-12-23T09-11-57.593Z.json",
+    "evidenceSha256": "525ae036de7b1338226a811f402098592c8882a706fa6598bcc45ca50bc46da1",
+    "asOf": "2026-12-23T09:11:57.593Z",
+    "counterValue": 438
   },
   "changeFromPrevious": 2,
   "caveats": {
