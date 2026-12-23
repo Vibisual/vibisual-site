@@ -4,19 +4,19 @@
   "methodology": "github-installer-downloads-v2",
   "stars": 1,
   "installerDownloads": 389,
-  "allAssetDownloads": 2136,
+  "allAssetDownloads": 2151,
   "verifiedInstallations": null,
   "activeUsers": null,
-  "asOf": "2026-12-23T02:45:31.403Z",
+  "asOf": "2026-12-23T08:15:59.296Z",
   "source": "https://api.github.com/repos/Vibisual/vibisual/releases?per_page=100",
   "methodologyUrl": "/metrics/",
-  "snapshot": "/metrics/snapshots/2026-12-23T02-45-31.403Z.json",
-  "evidenceSha256": "5a451c5b652a9f0befb9ce47d02e4984a8a6ef644fa745b51cd9705f78f1faab",
-  "dataSha256": "6eb86c5ade41d876dfdfdaaaca2276a8e0e679677cc71ac21d1de2037885eb7f",
+  "snapshot": "/metrics/snapshots/2026-12-23T08-15-59.296Z.json",
+  "evidenceSha256": "b844a06d589ecd32157886e5077afad03613e69bf46c43316a513bfc312ff5e4",
+  "dataSha256": "7a15cb2da1241f3150e5e177193feab4d13770cd27846c6d25dfca43aeba784a",
   "previousObservation": {
-    "snapshot": "/metrics/snapshots/2026-12-22T22-25-57.119Z.json",
-    "evidenceSha256": "56c6973231879a88794bbec9e3681a3a7900488245ab274cb9f94081f5a2f7c3",
-    "asOf": "2026-12-22T22:25:57.119Z"
+    "snapshot": "/metrics/snapshots/2026-12-23T02-45-31.403Z.json",
+    "evidenceSha256": "5a451c5b652a9f0befb9ce47d02e4984a8a6ef644fa745b51cd9705f78f1faab",
+    "asOf": "2026-12-23T02:45:31.403Z"
   },
   "downloadChange": {
     "basis": "same-methodology-asset-ids",
@@ -26,21 +26,21 @@
     "retainedInstallerDelta": 0,
     "enteredInstallerDownloads": 0,
     "leftInstallerDownloads": 0,
-    "allAssetDelta": 2
+    "allAssetDelta": 15
   },
   "release": {
-    "tag": "v0.2.9",
+    "tag": "v0.2.10",
     "win": [
-      "Vibisual-0.2.9-setup.exe"
+      "Vibisual-0.2.10-setup.exe"
     ],
     "mac": [
-      "Vibisual-0.2.9-arm64.dmg",
-      "Vibisual-0.2.9.dmg"
+      "Vibisual-0.2.10-arm64.dmg",
+      "Vibisual-0.2.10.dmg"
     ],
     "linux": [
-      "Vibisual-0.2.9.AppImage",
-      "vibisual-0.2.9.x86_64.rpm",
-      "vibisual_0.2.9_amd64.deb"
+      "Vibisual-0.2.10.AppImage",
+      "vibisual-0.2.10.x86_64.rpm",
+      "vibisual_0.2.10_amd64.deb"
     ]
   }
 }
